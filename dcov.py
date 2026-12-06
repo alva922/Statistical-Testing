@@ -3,7 +3,7 @@
 # Distance Covariance Tests for Multivariate Independence
 # S&P 500 Returns vs VIX Changes
 # ============================================================
-
+#
 import warnings
 warnings.filterwarnings("ignore")
 
