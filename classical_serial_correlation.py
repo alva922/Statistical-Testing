@@ -662,7 +662,7 @@ p_value                  : 0.000000
 confidence_level         : 0.950000
 lower_limit              : -0.051152
 upper_limit              : 0.049824
-reject_null              : Tru
+reject_null              : True
 
 
 
